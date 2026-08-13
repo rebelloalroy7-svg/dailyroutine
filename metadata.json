@@ -1,0 +1,6 @@
+{
+  "name": "Routinely",
+  "description": "A calm, modern personal productivity and daily routine app for scheduling, habits, and progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
